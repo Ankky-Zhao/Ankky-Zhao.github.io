@@ -8,6 +8,8 @@ sections:
   content:
     title: News
     text: |-
+      **Nov 2026** · Released the [LLM Mechanism Roadmap](https://github.com/Ankky-Zhao/llm-mechanism-roadmap), a bilingual path through the internals of large language models with derivations, exercises and an interview question bank.
+
       **Oct 2026** · Launched this website. I am open to collaboration on trustworthy AI and LLM agents, see [Open to Collaboration](/collaborate/).
 
       **Oct 2026** · Released the [Web Scraping Roadmap](https://github.com/Ankky-Zhao/web-scraping-roadmap), a bilingual guide from first request to a finished scraping project.
