@@ -14,7 +14,7 @@ tech_stack:
 - GitHub Pages
 status: Live
 featured: true
-weight: 1
+weight: 3
 links:
 - type: live
   url: https://ankky-zhao.github.io/llm-mechanism-roadmap/

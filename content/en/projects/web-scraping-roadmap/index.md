@@ -12,7 +12,7 @@ tech_stack:
 - AI-assisted coding
 status: Live
 featured: true
-weight: 2
+weight: 1
 links:
 - type: live
   url: https://ankky-zhao.github.io/web-scraping-roadmap/
